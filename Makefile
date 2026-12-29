@@ -12,7 +12,9 @@ links:
 	@echo "Grafana: http://localhost:3000"
 
 start-project:
-	docker-compose -p mlops up -d --build
+	#docker-compose -p mlops up -d --build
+	COMPOSE_PROJECT_NAME=mlops docker compose up -d --build
 
 stop-project:
-	docker-compose -p mlops down
+	#docker-compose -p mlops down
+	COMPOSE_PROJECT_NAME=mlops docker compose down

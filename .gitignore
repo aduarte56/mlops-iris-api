@@ -1,0 +1,3 @@
+.htpasswd
+
+deployments/nginx/certs/
